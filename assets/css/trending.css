@@ -1,0 +1,178 @@
+.FlexArrowTitleTrending{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.FlesArrowTrending{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.FlexContenedorTrending{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    margin: 50px 0px;
+
+}
+.Trending{
+    width: 230px;
+    border: 2px solid var(--grisMarco);
+    padding: 0px 15px;
+    cursor: pointer;
+    position: relative;
+}
+.ContenedorImgTrending{
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+.ContenedorImgTrending img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.ContenedorImgTrending .img-hover {
+  opacity: 0;
+}
+
+
+.Trending:hover .ContenedorImgTrending .img-hover {
+  opacity: 1;
+}
+
+.Trending:hover .ContenedorImgTrending .img-mostrada {
+  opacity: 0;
+}
+
+.ContenedorInfoTrending .TitleTrading {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+
+}
+
+.FlexStarPuntuacionTrending{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0px;
+
+}
+.FlexStarPuntuacionTrending .FlexStarTrending{
+    color:  #bfbfbf;
+}
+
+.ContenedorInfoTrending .PrecioTrending{
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.ContenedorInfoTrending .BtnTrending{
+    margin: 10px 0px;
+    
+}
+.ContenedorInfoTrending .BtnTrending a button{
+    width: 100%;
+    padding: 12px 0px;
+    border: none;
+    border-radius: 5px;
+    background-color: var(--grisClaro);
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 700;
+    transition: all  ease .3s;
+}
+
+.ContenedorInfoTrending .BtnTrending a button:hover{
+    background-color: var(--orange);
+} 
+
+.FlexIconTrending{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 0;
+    right: 0;
+    padding: 20px;
+    
+}
+
+.FlexIconTrending .IconosTredin{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--grisClaro);
+    transition: all ease .3s;
+    display: none;
+}
+.FlexIconTrending .IconosTredin:hover{
+  background-color: var(--orange);
+}
+.Trending:hover .FlexIconTrending .IconosTredin{
+  display: flex;
+}
+
+.FlesArrowTrending .ArrowIconT{
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--grisClaro);
+  transition: all ease .3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.FlesArrowTrending .ArrowIconT:hover{
+  background-color: var(--orange);
+
+}
+
+
+
+/*
+
+
+.contenedorImgTrending {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+
+.contenedorImgTrending img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.contenedorImgTrending .img-hover {
+  opacity: 0;
+}
+
+
+.trending:hover .contenedorImgTrending .img-hover {
+  opacity: 1;
+}
+
+.trending:hover .contenedorImgTrending .img-mostrada {
+  opacity: 0;
+}
+
+*/

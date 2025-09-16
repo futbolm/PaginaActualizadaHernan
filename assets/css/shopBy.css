@@ -1,0 +1,186 @@
+.FlexContenedorTitleArrowShopBy{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin: 30px 0px;
+}
+
+.FlexContenedorArrowShopBy{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.FlexContenedorArrowShopBy .ArrowIconS{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: var(--grisClaro);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all ease .3s;
+}
+
+.FlexContenedorArrowShopBy .ArrowIconS:hover{
+    background-color: var(--orange);
+}
+
+.FlexContenedorShopBy{
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    flex-wrap: wrap;
+  
+}
+
+
+
+.Shop{
+    width: 230px;
+    border: 2px solid var(--grisMarco);
+    padding: 0px 15px;
+    position: relative;
+    cursor: pointer;
+}
+
+.ContenedorImgShop{
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.ContenedorImgShop img{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.ContenedorImgShop .img-hoverShop {
+  opacity: 0;
+}
+
+
+.Shop:hover .ContenedorImgShop .img-hoverShop {
+  opacity: 1;
+}
+
+.Shop:hover .ContenedorImgShop .img-ShopMostrada {
+  opacity: 0;
+}
+
+/*.contenedorImgTrending {
+  position: relative;
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+
+.contenedorImgTrending img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.contenedorImgTrending .img-hover {
+  opacity: 0;
+}
+
+
+.trending:hover .contenedorImgTrending .img-hover {
+  opacity: 1;
+}
+
+.trending:hover .contenedorImgTrending .img-mostrada {
+  opacity: 0;
+}
+*/
+
+
+.ContenedorInfoShop h3{
+   font-size: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.FlexStartShop{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0px;
+
+}
+
+.FlexStartShop .FLexStarShop{
+    color: #bfbfbf;
+}
+
+.ContenedorInfoShop .PrecioShop{
+    font-size: 18px;
+    font-weight: 700;
+    
+}
+
+.ContenedorInfoShop .BtnShop {
+    margin: 10px 0px;
+}
+
+.ContenedorInfoShop .BtnShop a button{
+    padding: 12px 0px;
+    width: 100%;
+    border: none;
+    background-color: var(--grisClaro);
+    font-size: 16px;
+    border-radius: 5px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all ease .3s;
+}
+
+.ContenedorInfoShop .BtnShop a button:hover{
+    background-color: var(--orange);
+}
+
+
+.FlexContenedorIconShop{
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    top: 0;
+    right: 0;
+    padding: 20px;
+    
+}
+
+.FlexContenedorIconShop .IconoShop{
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--grisClaro);
+    transition: all ease .3s;
+    display: none;
+    cursor: pointer;
+}
+.FlexContenedorIconShop .IconoShop:hover{
+  background-color: var(--orange);
+}
+
+.Shop:hover .FlexContenedorIconShop .IconoShop{
+    display: flex;
+}
